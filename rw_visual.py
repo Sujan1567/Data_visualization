@@ -18,8 +18,8 @@ while True:
     #making the axes invisible.
     ax.get_xaxis().set_visible(False)
     ax.get_yaxis().set_visible(False)
-    # plt.show()
-    plt.savefig("visual_plot.png", bbox_inches="tight")
+    plt.show()
+    # plt.savefig("visual_plot.png", bbox_inches="tight")
 
     keep_running = input("you want to continue y/n?")
     if keep_running == "n":
